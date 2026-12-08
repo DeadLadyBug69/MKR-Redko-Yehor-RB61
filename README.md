@@ -1,6 +1,6 @@
 ## Завдання 1
 
-<img width="872" height="728" alt="image" src="[https://github.com/user-attachments/assets/4f8ab663-8f4e-4fdd-b063-dd9711e25f7e](https://github.com/user-attachments/assets/4f8ab663-8f4e-4fdd-b063-dd9711e25f7e)" />
+<img width="872" height="728" alt="Screenshot 2026-12-08 131320" src="https://github.com/user-attachments/assets/81c710f4-3676-4198-8074-0d18a8763717" />
 
 1. Створюється матриця `arr[2][4]` (2 рядки та 4 стовпці), яка заповнюється по рядках:
    - Нульовий (перший) рядок: `{1, 2, 3, 4}`
@@ -24,7 +24,7 @@
 
 **Виведення:** `res=4`
 
-<img width="476" height="25" alt="image" src="[https://github.com/user-attachments/assets/8f8352bc-2e97-4062-896e-a9c3411a1ffe](https://github.com/user-attachments/assets/8f8352bc-2e97-4062-896e-a9c3411a1ffe)" />
+<img width="476" height="25" alt="Screenshot 2026-12-08 132637" src="https://github.com/user-attachments/assets/7451025c-963f-4569-9fd2-23a438c5ed65" />
 
 І справді, результатом є `res=4`.
 
@@ -32,7 +32,7 @@
 
 ## Завдання 2
 
-<img width="837" height="367" alt="image" src="[https://github.com/user-attachments/assets/9869183f-d3f8-4b90-9912-13fe4ded3b5f](https://github.com/user-attachments/assets/9869183f-d3f8-4b90-9912-13fe4ded3b5f)" />
+<img width="837" height="367" alt="Screenshot 2026-12-08 132726" src="https://github.com/user-attachments/assets/9a9f5c29-40ff-423f-a81e-08078dbf35e1" />
 
 1. Оголошуються початкові значення `a = 1`, `b = 0`.
 2. Перевіряється умова `if (a > 5)`. Результат `1 > 5` → **хиба**, тому програма переходить у гілку `else`.
@@ -41,7 +41,7 @@
 
 **Виведення:** `b=2`
 
-<img width="487" height="21" alt="image" src="[https://github.com/user-attachments/assets/85ff46fc-f900-4f3f-a4c7-1ef10fde479a](https://github.com/user-attachments/assets/85ff46fc-f900-4f3f-a4c7-1ef10fde479a)" />
+<img width="487" height="21" alt="Screenshot 2026-12-08 134103" src="https://github.com/user-attachments/assets/37bf5283-c742-4c2c-81b2-70735c44922b" />
 
 Дійсно, програма вивела `b=2`.
 
@@ -49,7 +49,7 @@
 
 ## Завдання 3
 
-<img width="826" height="493" alt="image" src="[https://github.com/user-attachments/assets/70012694-d971-466b-acec-d90ad10d1925](https://github.com/user-attachments/assets/70012694-d971-466b-acec-d90ad10d1925)" />
+<img width="854" height="479" alt="Screenshot 2026-12-08 134155" src="https://github.com/user-attachments/assets/4af0618f-8c2b-4761-9820-80b1095b9701" />
 
 1. Оголошено `a = 1`, `x = 0`.
 2. Оператор `switch (a)` знаходить відповідну мітку `case 1:` і виконує команду `x = 1;`.
@@ -60,7 +60,7 @@
 
 **Виведення:** `x=4`
 
-<img width="483" height="39" alt="image" src="[https://github.com/user-attachments/assets/4afaa5e1-cb7e-4688-b552-c5097530d4b3](https://github.com/user-attachments/assets/4afaa5e1-cb7e-4688-b552-c5097530d4b3)" />
+<img width="322" height="35" alt="Screenshot 2026-12-08 134806" src="https://github.com/user-attachments/assets/9afc9244-c117-475b-9977-78c85d00636a" />
 
 Все вірно, програма вивела `x=4`.
 
@@ -68,7 +68,7 @@
 
 ## Завдання 4
 
-<img width="738" height="584" alt="image" src="[https://github.com/user-attachments/assets/f48675b5-ec7a-43e1-94e1-be336a6e79df](https://github.com/user-attachments/assets/f48675b5-ec7a-43e1-94e1-be336a6e79df)" />
+<img width="738" height="584" alt="Screenshot 2026-12-08 135015" src="https://github.com/user-attachments/assets/c038b209-e947-4036-9576-7414d277ea9a" />
 
 1. Оголошується масив `A` на `SIZE = 8` елементів, а також змінні `y` та `index`.
 2. Перший цикл `for` проходить по всіх індексах від `0` до `7` і заповнює масив за формулою `A[index] = 8 - index`. У результаті масив набуває вигляду: `{8, 7, 6, 5, 4, 3, 2, 1}`.
@@ -82,7 +82,7 @@
 
 **Виведення:** `y=2`
 
-<img width="265" height="46" alt="Screenshot 2026-12-08 141051" src="[https://github.com/user-attachments/assets/43ff4aff-619f-49ed-9286-4fb0515190f8](https://github.com/user-attachments/assets/43ff4aff-619f-49ed-9286-4fb0515190f8)" />
+<img width="265" height="46" alt="Screenshot 2026-12-08 141051" src="https://github.com/user-attachments/assets/2d089ec8-e147-4ec9-8775-87cea082aa62" />
 
 Вивід є коректним, `y=2`.
 
@@ -90,7 +90,7 @@
 
 ## Завдання 5
 
-<img width="830" height="127" alt="image" src="[https://github.com/user-attachments/assets/5c876739-44f3-4395-b123-cac9ed8ddc7d](https://github.com/user-attachments/assets/5c876739-44f3-4395-b123-cac9ed8ddc7d)" />
+<img width="830" height="127" alt="Screenshot 2026-12-08 141319" src="https://github.com/user-attachments/assets/3b47a068-8967-4ffd-8dd5-257fb53400e2" />
 
 1. `+42` = `0010 1010`
 2. Інверсія (оскільки число від'ємне): `1101 0101`
@@ -102,7 +102,7 @@
 
 ## Завдання 6
 
-<img width="840" height="123" alt="image" src="[https://github.com/user-attachments/assets/abbec496-cd25-453b-b06b-ae77a5ca5a43](https://github.com/user-attachments/assets/abbec496-cd25-453b-b06b-ae77a5ca5a43)" />
+<img width="840" height="123" alt="Screenshot 2026-12-08 141448" src="https://github.com/user-attachments/assets/4642f397-487b-4049-88b2-40d4b5264470" />
 
 1. Оскільки старший біт дорівнює `1` — число від'ємне.
 2. Інверсія: `0111 1110`
@@ -114,7 +114,7 @@
 
 ## Завдання 7
 
-<img width="774" height="105" alt="image" src="[https://github.com/user-attachments/assets/cdc927f1-c780-4650-b8a3-84ad35c0f16a](https://github.com/user-attachments/assets/cdc927f1-c780-4650-b8a3-84ad35c0f16a)" />
+<img width="774" height="105" alt="Screenshot 2026-12-08 141736" src="https://github.com/user-attachments/assets/9fae9fed-16a5-4e0e-a366-6d79dd0cbaef" />
 
 1. Перетворення у двійкове число (по 4 біти): `1010 1111 0001 0000`
 2. Групування по 3 біти (справа наліво): `001 010 111 100 010 000`
@@ -125,13 +125,13 @@
 
 ## Завдання 8
 
-<img width="833" height="147" alt="image" src="[https://github.com/user-attachments/assets/e1676003-d924-4f2f-9b99-960180581603](https://github.com/user-attachments/assets/e1676003-d924-4f2f-9b99-960180581603)" />
+<img width="833" height="147" alt="Screenshot 2026-12-08 142024" src="https://github.com/user-attachments/assets/61b86a52-3e71-42a7-9aed-787926240179" />
 
 1. Знак: `S = 1` (мінус).
 2. Модуль у двійковій: `12 = 1100₂`, `0.78125 = 0.11001₂` → `1100.11001₂`.
 3. Нормалізація: `1.10011001₂ * 2^3` → `p = 3`.
 4. Порядок: `E = 3 + 127 = 130₁₀ = 10000010₂`.
-5. Мантиса: `10011001000000000000000`.
+5. Мантисса: `10011001000000000000000`.
 6. Двійковий код: `1100 0001 0100 1100 1000 0000 0000 0000`
 7. Шістнадцятковий код: `C14C8000`
 
@@ -141,7 +141,7 @@
 
 ## Завдання 9
 
-<img width="574" height="77" alt="image" src="[https://github.com/user-attachments/assets/0a65ce3b-ee07-4be7-8875-33ad16726004](https://github.com/user-attachments/assets/0a65ce3b-ee07-4be7-8875-33ad16726004)" />
+<img width="574" height="77" alt="Screenshot 2026-12-08 143339" src="https://github.com/user-attachments/assets/c84c750d-94a0-4c04-bc3f-da2687a705ab" />
 
 Вони містять оголошення (прототипи) функцій, константи, макроси та типи даних. Вони потрібні, щоб:
 - підключати стандартні бібліотеки (`stdio.h`, `math.h`, `stdlib.h`) і використовувати готові функції;
