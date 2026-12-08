@@ -1,5 +1,5 @@
 <img width="872" height="728" alt="image" src="https://github.com/user-attachments/assets/4f8ab663-8f4e-4fdd-b063-dd9711e25f7e" />
-
+<br><br>
 1. Створюється матриця ``` arr[2][4] ``` (на два рядки та чотири стовпці), яка буде заповнюватись по рядках:
 - Нульовий (перший) рядок: ``` {1, 2 ,3 ,4} ```
 - Перший (другий) рядок: ``` {5, 6, 7 ,8} ```
@@ -28,11 +28,7 @@
 <img width="476" height="25" alt="image" src="https://github.com/user-attachments/assets/8f8352bc-2e97-4062-896e-a9c3411a1ffe" />
 
 І справді, результатом є res = 4.
-
-
-
-
-
+<br><br>
 <img width="837" height="367" alt="image" src="https://github.com/user-attachments/assets/9869183f-d3f8-4b90-9912-13fe4ded3b5f" />
 
 
